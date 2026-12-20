@@ -166,3 +166,39 @@ Deployment to a cloud platform.
 Developed as a portfolio project to demonstrate C# development, database management, API development, and software testing skills.
 
 Project focus: Software Development | Quality Assurance | Test Automation
+
+
+inventory-order-management-dotnet/
+│
+├── src/
+│   ├── Inventory.Api/
+│   │   ├── Controllers/
+│   │   ├── Models/
+│   │   ├── DTOs/
+│   │   ├── Services/
+│   │   ├── Data/
+│   │   └── Program.cs
+│   │
+│   └── Inventory.Web/
+│       ├── css/
+│       ├── js/
+│       └── pages/
+│
+├── tests/
+│   ├── Inventory.UnitTests/
+│   ├── Inventory.ApiTests/
+│   └── Inventory.UITests/
+│
+├── docs/
+│   ├── requirements.md
+│   ├── test-plan.md
+│   ├── test-cases.md
+│   └── bug-reports.md
+│
+├── .github/
+│   └── workflows/
+│       └── dotnet.yml
+│
+├── .gitignore
+├── README.md
+└── InventoryManagement.sln
