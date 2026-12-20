@@ -168,7 +168,7 @@ Developed as a portfolio project to demonstrate C# development, database managem
 Project focus: Software Development | Quality Assurance | Test Automation
 
 
-inventory-order-management-dotnet/
+inventory-order-management
 │
 ├── src/
 │   ├── Inventory.Api/
